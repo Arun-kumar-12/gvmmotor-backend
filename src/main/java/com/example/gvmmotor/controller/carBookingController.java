@@ -30,7 +30,10 @@ import com.example.gvmmotor.service.carBookingService;
 
 @RestController
 @RequestMapping("/api/bookings")
-@CrossOrigin(origins = "http://localhost:4200", allowCredentials = "true")
+@CrossOrigin(origins = {
+    "http://localhost:4200",
+    "https://gvmmotor-frontend.vercel.app"
+}, allowCredentials = "true")
 public class carBookingController {
 
     @Autowired

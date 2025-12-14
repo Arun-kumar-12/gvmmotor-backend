@@ -28,7 +28,10 @@ import java.nio.file.Paths;
 
 @RestController
 @RequestMapping("/api/cars")
-@CrossOrigin(origins = "http://localhost:4200", allowCredentials = "true")
+@CrossOrigin(origins = {
+    "http://localhost:4200",
+    "https://gvmmotor-frontend.vercel.app"
+}, allowCredentials = "true")
 public class carController {
     @Autowired
     private carService service;

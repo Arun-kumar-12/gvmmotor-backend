@@ -13,7 +13,8 @@ public class CorsConfig {
             @Override
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/**")
-                        .allowedOrigins("https://localhost:4200") // <-- Angular hosted URL
+                        .allowedOrigins("https://localhost:4200",
+                            "https://gvmmotor-frontend.vercel.app") // <-- Angular hosted URL
                         .allowedMethods("GET","POST","PUT","DELETE")
                         .allowedHeaders("*");
             }

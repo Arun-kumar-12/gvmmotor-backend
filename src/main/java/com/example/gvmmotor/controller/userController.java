@@ -26,7 +26,10 @@ import org.springframework.web.bind.annotation.PutMapping;
 
 @RestController
 @RequestMapping("/api/users")
-@CrossOrigin(origins = "http://localhost:4200",allowCredentials = "true")
+@CrossOrigin(origins = {
+    "http://localhost:4200",
+    "https://gvmmotor-frontend.vercel.app"
+},allowCredentials = "true")
 public class userController {
     @Autowired
     private userService Service;
